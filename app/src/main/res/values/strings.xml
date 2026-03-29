@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">AtlantCloud</string>
+    <string name="nav_storage">Storage</string>
+    <string name="nav_system">System</string>
+    <string name="nav_terminal">Terminal</string>
+    <string name="nav_downloads">Downloads</string>
+    <string name="nav_servers">Nodes</string>
+    <string name="nav_settings">Settings</string>
+    
+    <string name="menu_create_folder">Create Folder</string>
+    <string name="menu_create_file">Create File</string>
+    <string name="menu_upload_file">Upload File</string>
+    
+    <string name="dialog_new_folder">New Folder</string>
+    <string name="dialog_new_file">New File</string>
+    <string name="dialog_delete_title">Delete</string>
+    <string name="dialog_delete_confirm">Do you really want to delete %s?</string>
+    
+    <string name="btn_create">CREATE</string>
+    <string name="btn_delete">DELETE</string>
+    <string name="btn_cancel">CANCEL</string>
+    
+    <string name="toast_saved">Saved</string>
+    <string name="toast_saved_local">Saved locally</string>
+    <string name="toast_error">Error: %s</string>
+</resources>

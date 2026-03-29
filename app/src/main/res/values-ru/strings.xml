@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">AtlantCloud</string>
+    <string name="nav_storage">Хранилище</string>
+    <string name="nav_system">Система</string>
+    <string name="nav_terminal">Терминал</string>
+    <string name="nav_downloads">Загрузки</string>
+    <string name="nav_servers">Узлы</string>
+    <string name="nav_settings">Настройки</string>
+    
+    <string name="menu_create_folder">Создать папку</string>
+    <string name="menu_create_file">Создать файл</string>
+    <string name="menu_upload_file">Загрузить файл</string>
+    
+    <string name="dialog_new_folder">Новая папка</string>
+    <string name="dialog_new_file">Новый файл</string>
+    <string name="dialog_delete_title">Удаление</string>
+    <string name="dialog_delete_confirm">Вы действительно хотите удалить %s?</string>
+    
+    <string name="btn_create">СОЗДАТЬ</string>
+    <string name="btn_delete">УДАЛИТЬ</string>
+    <string name="btn_cancel">ОТМЕНА</string>
+    
+    <string name="toast_saved">Сохранено</string>
+    <string name="toast_saved_local">Сохранено локально</string>
+    <string name="toast_error">Ошибка: %s</string>
+</resources>
