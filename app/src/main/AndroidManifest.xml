@@ -24,6 +24,7 @@
             android:name=".MainActivity"
             android:exported="true"
             android:label="@string/app_name"
+            android:windowSoftInputMode="adjustResize"
             android:theme="@style/Theme.CloudF">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -33,6 +34,12 @@
 
         <service 
             android:name=".TransferService"
+            android:enabled="true"
+            android:exported="false"
+            android:foregroundServiceType="dataSync" />
+
+        <service 
+            android:name=".TerminalService"
             android:enabled="true"
             android:exported="false"
             android:foregroundServiceType="dataSync" />
